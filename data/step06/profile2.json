@@ -1,0 +1,19 @@
+{
+  "company": "HelloWorldLabs",
+  "teacher": "Sheep",
+  "skills": [
+    "python",
+    "pandas",
+    "ai"
+  ],
+  "active": true,
+  "students": [
+    {
+      "name": "홍길동"
+    },
+    {
+      "name": "유관순"
+    }
+  ],
+  "location": "Seoul"
+}
